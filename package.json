@@ -1,0 +1,14 @@
+{
+  "name": "hexo-plugin-helpers",
+  "version": "1.0.0",
+  "description": "Hexo plugin with various helper functions and filters",
+  "main": "index.js",
+  "keywords": [
+    "hexo",
+    "helper",
+    "filter"
+  ],
+  "dependencies": {
+    "keyword-extractor": "^0.0.28"
+  }
+}
